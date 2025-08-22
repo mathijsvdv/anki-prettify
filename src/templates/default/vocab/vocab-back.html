@@ -1,22 +1,12 @@
 <!-- Prettify Vocab Card (back) -->
 <div class="prettify-flashcard">
   <div class="prettify-deck">{{Deck}}</div>
-  <div class="prettify-field prettify-field--target">
-    {{Target Language}}
-    {{#Audio}}
-      <div class="prettify-audio">
-        <audio controls src="{{Audio}}"></audio>
-      </div>
-    {{/Audio}}
-  </div>
+  <div class="prettify-field prettify-field--target">{{Audio}}{{Target Language}}</div>
+  {{Image}}
+  <div class="prettify-field prettify-field--example">{{Example Sentence}}</div>
+  <hr class="prettify-divider prettify-divider--answer" id="answer" />
   <div class="prettify-field prettify-field--native">{{Native Language}}</div>
   <div class="prettify-field prettify-field--definition">{{Definition}}</div>
-  <div class="prettify-field prettify-field--example">{{Example Sentence}}</div>
-  {{#Image}}
-    <div class="prettify-image">
-      <img src="{{Image}}" alt="{{Target Language}}" />
-    </div>
-  {{/Image}}
   {{#Tags}}
   <div class="prettify-tags">{{clickable:Tags}}</div>
   {{/Tags}}

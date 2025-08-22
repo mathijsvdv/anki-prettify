@@ -16,7 +16,7 @@ Links:
   --font-size-small: 14px;
   --font-family: "Rubik", -apple-system, sytem-ui, BlinkMacSystemFont, Segoe UI,
     Roboto, Helvetica, Arial, sans-serif;
-  --img-width: 50%;
+  --img-width: 40%;
   --img-brightness: 1;
   --img-filter: none;
 }
@@ -393,5 +393,27 @@ pre {
   background: #eceff4;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(46, 52, 64, 0.08);
+}
+.prettify-target-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+}
+.prettify-audio-btn {
+  background: var(--text-bg-selected);
+  border: none;
+  border-radius: 50%;
+  width: 2em;
+  height: 2em;
+  font-size: 1.2em;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+.prettify-audio-btn:hover {
+  background: var(--divider);
 }
 /* -------------------------------------------------- END OF THEME */

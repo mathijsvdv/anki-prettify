@@ -122,6 +122,45 @@ html:not(.mobile) .card {
   font-size: var(--font-size-small);
 }
 
+.prettify-field--target {
+  font-size: 2em;
+  font-weight: bold;
+  color: #5e81ac; /* nord blue */
+  text-align: center;
+  margin: 1em 0 0.5em 0;
+}
+
+.prettify-field--native {
+  font-size: 1.2em;
+  color: #4c566a; /* nord gray */
+  font-style: italic;
+  margin-bottom: 0.5em;
+  text-align: center;
+}
+
+.prettify-field--definition {
+  font-size: 1.1em;
+  background: #eceff4; /* nord light bg */
+  border-left: 4px solid #5e81ac;
+  padding: 0.5em 1em;
+  margin: 0.5em 0;
+  color: #2e3440;
+}
+.card.night_mode .prettify-field--definition {
+  background: #3b4252; /* nord dark bg */
+  color: #e7e9f0;
+  border-left: 4px solid #81a1c1;
+}
+
+.prettify-field--example {
+  font-size: 1em;
+  color: #434c5e;
+  font-style: italic;
+  border-left: 3px solid #d8dee9;
+  padding-left: 1em;
+  margin: 0.5em 0;
+}
+
 /* -------------------------------------------------- CLOZE */
 .cloze {
   background-color: var(--cloze-bg);
@@ -224,6 +263,19 @@ html:not(.mobile) img:active {
   top: 0;
   transform: translate(calc(50vw - 50%), calc(50vh - 50%));
   z-index: 100;
+}
+
+/* -------------------------------------------------- PRETTIFY IMAGE */
+.prettify-image {
+  display: flex;
+  justify-content: center;
+  margin: 1em 0;
+}
+.prettify-image img {
+  max-width: 100%;
+  max-height: 180px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(46, 52, 64, 0.08);
 }
 
 /* -------------------------------------------------- TABLES */
@@ -330,5 +382,20 @@ pre {
   src: local("Rubik-BoldItalic"), url("_Rubik-BoldItalic.woff2") format("wofff2");
   font-style: italic;
   font-weight: bold;
+}
+/* -------------------------------------------------- AUDIO */
+.prettify-audio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1em 0;
+}
+.prettify-audio audio {
+  outline: none;
+  width: 220px;
+  height: 32px;
+  background: #eceff4;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(46, 52, 64, 0.08);
 }
 /* -------------------------------------------------- END OF THEME */

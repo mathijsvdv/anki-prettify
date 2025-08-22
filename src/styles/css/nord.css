@@ -125,14 +125,14 @@ html:not(.mobile) .card {
 .prettify-field--target {
   font-size: 2em;
   font-weight: bold;
-  color: #5e81ac; /* nord blue */
+  color: var(--link-fg);
   text-align: center;
   margin: 1em 0 0.5em 0;
 }
 
 .prettify-field--native {
   font-size: 1.2em;
-  color: #4c566a; /* nord gray */
+  color: var(--text-fg-faint);
   font-style: italic;
   margin-bottom: 0.5em;
   text-align: center;
@@ -140,25 +140,21 @@ html:not(.mobile) .card {
 
 .prettify-field--definition {
   font-size: 1.1em;
-  background: #eceff4; /* nord light bg */
-  border-left: 4px solid #5e81ac;
+  background: var(--text-bg-selected);
+  border-left: 4px solid var(--link-fg);
   padding: 0.5em 1em;
   margin: 0.5em 0;
-  color: #2e3440;
-}
-.card.night_mode .prettify-field--definition {
-  background: #3b4252; /* nord dark bg */
-  color: #e7e9f0;
-  border-left: 4px solid #81a1c1;
+  color: var(--text-fg);
 }
 
 .prettify-field--example {
   font-size: 1em;
-  color: #434c5e;
+  color: var(--text-fg);
   font-style: italic;
-  border-left: 3px solid #d8dee9;
+  border-left: 3px solid var(--divider);
   padding-left: 1em;
   margin: 0.5em 0;
+  background: var(--text-bg-selected);
 }
 
 /* -------------------------------------------------- CLOZE */

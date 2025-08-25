@@ -146,6 +146,9 @@ html:not(.mobile) .card {
   margin: 0.5em 0;
   color: var(--text-fg);
 }
+.prettify-field--definition:empty { 
+  display: none;
+}
 
 .prettify-field--example {
   font-size: 1em;
